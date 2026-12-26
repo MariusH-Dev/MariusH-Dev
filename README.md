@@ -1,27 +1,33 @@
-# 👋 Hi, I'm Marius Hübbertz (@MariusH-Dev)
+![A robin’s song becomes an audio waveform and feeds into a microcontroller.](assets/birdsong.webp)
 
-👀 **What excites me**:  
-I'm passionate about building software that improves everyday life, whether it's small personal tools or larger projects that solve real-world problems. The ability to create meaningful solutions with just a laptop and code never ceases to amaze me.
+# Hi, I’m Marius 👋
 
-🌱 **What I'm currently exploring**:  
-I am currently delving into C and C++ for embedded systems and microcontroller projects. I also enjoy working on small apps with Swift for iOS/macOS and developing practical tools that add real value to my personal life.
+I tinker with microcontrollers in C, build native apps in Swift, and [write APIs in C#](https://github.com/MariusH-Dev/todoApi).
 
-💻 **What I am currently working on**:  
-- Programming with C/C++
-- Programming with C# 
-- Personal app development with Swift  
-- Small projects for friends and family that simplify everyday tasks
+One of my **on-device AI** projects starts in the woods. There’s no cell service, and I can hear a bird I can’t see. Can my iPhone recognize it by its song?
 
-🌐 My Tech Blog:
-I write about programming, embedded systems, and other tech-related topics on my [blog](mariushuebbertz.info/blog). Check it out for tutorials, personal experiences, and more.
+## What I’m building
 
-💞️ **Collaborate with me**:  
-I am always open to collaborating on projects that push the limits of my skills, especially in the areas of C/C++ and app development. If you have a challenging idea, I would love to hear about it.
-
-📫 **Let's connect**:  
-You can reach me via my website: [mariushuebbertz.info](https://mariushuebbertz.info) or drop me a message here on GitHub.
-
-😄 **Pronouns**: He
-
-⚡ **Fun fact**:  
-I love tinkering with microcontrollers in my free time—sometimes I'll spend hours perfecting small projects just because I enjoy the challenge.
+<table>
+  <tr>
+    <td align="center" width="72"><img src="assets/field.svg" width="48" alt=""></td>
+    <td>
+      <strong>Artenblick</strong> &nbsp;·&nbsp; <sub>iPhone &nbsp; / &nbsp; SwiftUI &nbsp; / &nbsp; Core ML</sub><br>
+      An offline field guide for iPhone. Snap a photo or let the app listen to a bird call. It suggests likely species and lets you compare them in the field.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><img src="assets/audio.svg" width="48" alt=""></td>
+    <td>
+      <strong><a href="https://github.com/MariusH-Dev/Klarzeile">Klarzeile</a></strong> &nbsp;·&nbsp; <sub>macOS &nbsp; / &nbsp; WhisperKit &nbsp; / &nbsp; MLX</sub><br>
+      Press a shortcut, speak, and your words appear wherever you’re typing. Your Mac handles transcription and optional cleanup locally. Audio stays in memory.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><img src="assets/standards.svg" width="48" alt=""></td>
+    <td>
+      <strong>Engineering Standards</strong> &nbsp;·&nbsp; <sub>GitHub Rulesets &nbsp; / &nbsp; CI &nbsp; / &nbsp; TypeScript</sub><br>
+      I’m turning architecture and code review rules into automated checks. In my <a href="https://github.com/MariusH-Dev/standards-governance-sandbox">public experiment</a>, a GitHub App could approve a pull request, but only the maintainer could merge it.
+    </td>
+  </tr>
+</table>

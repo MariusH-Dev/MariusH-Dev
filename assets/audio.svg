@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Local dictation</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#0b1821"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 30v5m6-12v17m6-24v32m6-26v19m6-15v11m6-18v25" stroke="#78d8bb" stroke-width="3.2"/>
+    <path d="M49 18h6m-3 0v28m-3 0h6" stroke="#f8b370" stroke-width="2.6"/>
+  </g>
+</svg>

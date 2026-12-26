@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Field identification</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#0b1821"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 21v-5q0-3 3-3h5m22 0h5q3 0 3 3v5m0 22v5q0 3-3 3h-5m-22 0h-5q-3 0-3-3v-5" stroke="#78d8bb" stroke-width="2.6"/>
+    <path d="M21 43C19 27 30 25 43 20c0 15-3 24-19 22" fill="#143a39" stroke="#78d8bb" stroke-width="2.8"/>
+    <path d="m19 45 17-17m-8 8v-5m1 4h6" stroke="#f8b370" stroke-width="2.6"/>
+  </g>
+</svg>

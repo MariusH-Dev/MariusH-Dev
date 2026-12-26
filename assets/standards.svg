@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Engineering standards</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#0b1821"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+    <path d="M32 11c5 4 11 6 18 7v12c0 11-7 18-18 24-11-6-18-13-18-24V18c7-1 13-3 18-7Z" fill="#143a39" stroke="#78d8bb"/>
+    <path d="m23 32 6 6 12-13" stroke="#f8b370" stroke-width="3.6"/>
+  </g>
+</svg>
