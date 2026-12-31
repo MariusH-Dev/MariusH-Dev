@@ -2,9 +2,9 @@
 
 # Hi, I’m Marius 👋
 
-I’m a **Full Stack AI Engineer** based in Bottrop, Germany. I build digital signage software with Angular, C# and ASP.NET Core. Our Windows player caches the media and schedules users set up in the browser, so playback continues when the network drops.
+I build **on-device AI** apps in Swift and tinker with microcontrollers in C. I also write Python tools to test coding agents on my own projects.
 
-[Portfolio](https://mariushuebbertz.info/) · [Work experience](https://mariushuebbertz.info/profil/#beruf) · [Try Paarlauf](https://mariushuebbertz.info/projekte/paarlauf/)
+[Portfolio](https://mariushuebbertz.info/) · [Try Paarlauf](https://mariushuebbertz.info/projekte/paarlauf/)
 
 ## What I’m building
 
@@ -21,13 +21,6 @@ I’m a **Full Stack AI Engineer** based in Bottrop, Germany. I build digital si
     <td>
       <strong><a href="https://mariushuebbertz.info/projekte/artenblick/">Artenblick</a></strong> &nbsp;·&nbsp; <sub>iPhone &nbsp; / &nbsp; SwiftUI &nbsp; / &nbsp; Core ML</sub><br>
       It started with a bird I could hear but couldn’t see. Artenblick identifies birds by song and wildlife from photos, even offline. We’re building a hybrid search for the field guide using keywords and German text embeddings.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="72"><img src="assets/handoff.svg" width="48" alt=""></td>
-    <td>
-      <strong><a href="https://mariushuebbertz.info/projekte/avc/">Agentic Version Control</a></strong> &nbsp;·&nbsp; <sub>Python &nbsp; / &nbsp; Git &nbsp; / &nbsp; JSON Schema</sub><br>
-      I built this Git tool at work so a coding agent can resume another’s task without the original chat. My anonymized study of three handoffs shows how to spot tests that passed on an earlier revision.
     </td>
   </tr>
   <tr>
