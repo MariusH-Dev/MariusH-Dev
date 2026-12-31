@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Agent workflow</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#0b1821"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+    <rect x="11" y="13" width="42" height="38" rx="6" fill="#143a39" stroke="#78d8bb"/>
+    <path d="M12 23h40" stroke="#78d8bb" stroke-width="2.4"/>
+    <path d="m20 31 6 6-6 6m12 0h11" stroke="#f8b370" stroke-width="3.2"/>
+    <g fill="#78d8bb">
+      <circle cx="17.5" cy="18" r="1.5"/>
+      <circle cx="23.5" cy="18" r="1.5"/>
+    </g>
+  </g>
+</svg>
